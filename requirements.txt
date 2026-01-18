@@ -1,0 +1,4 @@
+pymupdf
+edge-tts
+google-genai
+pyinstaller
